@@ -1,0 +1,74 @@
+# ─── Teleport Settings ───────────────────────────────────────────────
+teleport-delay: 10                # Seconds before teleport
+cancel-on-move: true              # Cancel teleport if player moves
+move-threshold: 1.0               # Blocks moved before cancelling
+cooldown: 0                       # Cooldown between /spawn uses (0 = none)
+disabled-worlds: []               # Worlds where /spawn is blocked
+
+# ─── Warzone Worlds (teleport delay override) ─────────────────────────
+warzone:
+  worlds:
+    - "Warzone"
+  teleport-delay: 60               # Override delay in these worlds
+  message: "&eWarzone dimension detected — teleport delay increased to &6{seconds} &eseconds."
+  block-warps: true                # Block /warp in these worlds
+  block-warps-message: "&cYou cannot use /warp in the Warzone dimension. Use /spawn instead."
+
+# ─── Display ─────────────────────────────────────────────────────────
+display:
+  actionbar:
+    enabled: true
+    message: "&eTeleporting in &6{seconds} &eseconds..."
+  bossbar:
+    enabled: true
+    color: "WHITE"                # BLUE, GREEN, PINK, PURPLE, RED, WHITE, YELLOW
+    overlay: "PROGRESS"           # PROGRESS, NOTCHED_6, NOTCHED_10, NOTCHED_12, NOTCHED_20
+
+# ─── Titles (shown on cancel / success) ──────────────────────────────
+titles:
+  fade-in: 10
+  stay: 30
+  fade-out: 10
+  cancel-title: "&cCANCELLED"
+  cancel-subtitle: "&eStay still to teleport"
+  success-title: "&aTELEPORTED"
+  success-subtitle: ""
+
+# ─── Sounds ──────────────────────────────────────────────────────────
+sounds:
+  teleport-start:
+    sound: "minecraft:entity.enderman.teleport"
+    volume: 0.5
+    pitch: 1.0
+  teleport-tick:
+    sound: "minecraft:block.note_block.hat"
+    volume: 0.5
+    pitch: 1.0
+  teleport-cancel:
+    sound: "minecraft:block.anvil.land"
+    volume: 0.5
+    pitch: 1.0
+  teleport-success:
+    sound: "minecraft:entity.enderman.teleport"
+    volume: 1.0
+    pitch: 1.0
+
+# ─── Warps ─────────────────────────────────────────────────────────────
+warps:
+  default-cooldown: 30              # Seconds between /warp uses
+  points: {}                        # Warps are saved here
+
+# ─── Messages ────────────────────────────────────────────────────────
+messages:
+  countdown: "&eTeleporting in &6{seconds} &eseconds..."
+  cancelled: "&cTeleport cancelled! You moved."
+  success: "&aTeleported to spawn!"
+  no-spawn-set: "&cSpawn has not been set yet."
+  spawn-set: "&aSpawn location has been set!"
+  spawn-set-global: "&aGlobal spawn location updated!"
+  no-permission: "&cYou don't have permission to use this command."
+  already-teleporting: "&cYou are already being teleported!"
+  cooldown: "&cPlease wait {seconds} seconds before using /spawn again."
+  config-reloaded: "&aConfiguration reloaded!"
+  world-disabled: "&c/spawn is disabled in this world."
+  warp-cooldown: "&cPlease wait {seconds} seconds before using /warp again."

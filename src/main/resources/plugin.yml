@@ -1,0 +1,54 @@
+name: SetSpawn
+version: 2.0.0
+main: com.prismprojects.setspawn.SetSpawnPlugin
+api-version: "1.21"
+
+commands:
+  setspawn:
+    description: Set the global spawn location
+    usage: /<command> [reload]
+    permission: setspawn.set
+  spawn:
+    description: Teleport to the global spawn
+    usage: /<command>
+    permission: setspawn.use
+  spawni:
+    description: Instantly teleport to spawn
+    aliases: [spawninstant]
+    usage: /<command>
+    permission: setspawn.instant
+  setwarp:
+    description: Set a warp point
+    usage: /<command> <name>
+    permission: setspawn.setwarp
+  warp:
+    description: Teleport to a warp point
+    usage: /<command> <name>
+    permission: setspawn.warp
+  warps:
+    description: List all warps
+    usage: /<command>
+    permission: setspawn.warps
+
+permissions:
+  setspawn.set:
+    description: Allows setting the spawn location
+    default: op
+  setspawn.use:
+    description: Allows using /spawn
+    default: true
+  setspawn.reload:
+    description: Allows reloading the config
+    default: op
+  setspawn.instant:
+    description: Allows instant teleport to spawn
+    default: op
+  setspawn.setwarp:
+    description: Allows setting warp points
+    default: op
+  setspawn.warp:
+    description: Allows using /warp
+    default: true
+  setspawn.warps:
+    description: Allows listing warps
+    default: true
